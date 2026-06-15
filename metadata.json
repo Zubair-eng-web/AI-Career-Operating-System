@@ -1,0 +1,6 @@
+{
+  "name": "AI Career Operating System",
+  "description": "An intelligent full-stack career planner and optimizer powered by Gemini AI, featuring resume analysis, skill gap detection, roadmap generation, mock interviews, and smart job matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
